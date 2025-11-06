@@ -1,0 +1,59 @@
+ct as a Professional UI / UX designer and a full stack mern stack developer and create a syndic plaform that will running fully local platform for a building syndic
+ 
+this plaform is basiclly a dashboard that contains a sidebar that conatins : 
+Dashboard
+Building
+Apartments
+Charges
+Payments
+Reports
+Staff
+
+1 - Dashboard : 
+	over view and metrics 
+2 - Building : 
+	the list of the building / name / totalApartments ( display and filter + add or edit )
+3 - guardian : 
+	name / phone / email ( display and filter + add or edit )
+ 
+4 - apartments : 
+         buildingId / apartmentNumber / floor / type ( studio ) , s+1 ,s+2 , ..../ area / status / owner ( display and filter + add or edit )
+5 - owners : 
+        name / phone / email / ( display and filter + add or edit )
+6 - charges : 
+	buildingId / name / description / amount / type ( fixed / variable ) / category / createdAt / for the fix ed charges let the admin choose on which date to fix it  ( display and filter + add or edit )
+7 - Payement : 
+        apartmentId / totalDue / syndic payment / status / paymentMethod ( display and filter + add or edit )
+ 
+the price of the monthly syndic is fixed by the admin , the owner can pay more that the fixed price or less than the fixed price and the rest of the fees of the extra payed ammount get added to the next mounth 
+8 - Staff : 
+	this is a contact list that contains the the staff contact for exemple , the cleaning woemen , the the gards , electricaian , .... ( display and filter + add or edit ) 
+
+9 - Reports : 
+	abitlity to see some report and basic reports 
+
+the plaform is in french language 
+
+
+this platform have to be as you did describe previously and only managed by one admin that will run the application in local ( should be stored in user model with role admin )
+
+all the palform have to fully animated you can use Framer Motion , React Spring  or Anime.js/React-Anime 
+
+the website have to be modern , light vibrant colors
+
+for the icons and the assets yous can use Lordicon , Lottie + React-Lottie , Vivus.js , React Icons , Lineicons , Lottie React , Lucide React 
+
+the website have to be responsive  
+
+technology : use react js , node js , monogo db , vite and javascript  , .module.css files for each components  
+give me the project structure 
+
+make the code simple , user-friendly and clean 
+
+give me the project architecture ( do not make it to much complicated make it simple and efficiant ) 
+ 
+give me a step by step guide to setup this poject 
+
+give me a python script that will create those folders and files ( emty files that will be filed later ) 
+
+give me the full code for the files in the frontend folder and the backend folder

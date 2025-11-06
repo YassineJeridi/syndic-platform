@@ -1,0 +1,99 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.primary {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.primary:hover:not(:disabled) {
+    background-color: var(--primary-dark);
+    box-shadow: var(--shadow-lg);
+}
+
+.secondary {
+    background-color: var(--secondary);
+    color: var(--white);
+}
+
+.secondary:hover:not(:disabled) {
+    background-color: #7c3aed;
+}
+
+.outline {
+    background-color: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+.outline:hover:not(:disabled) {
+    background-color: var(--light);
+}
+
+.danger {
+    background-color: var(--danger);
+    color: var(--white);
+}
+
+.danger:hover:not(:disabled) {
+    background-color: #dc2626;
+}
+
+.success {
+    background-color: var(--success);
+    color: var(--white);
+}
+
+.success:hover:not(:disabled) {
+    background-color: #059669;
+}
+
+.sm {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.md {
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.lg {
+    padding: 14px 28px;
+    font-size: 16px;
+}
+
+.fullWidth {
+    width: 100%;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+}
+
+.spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+}

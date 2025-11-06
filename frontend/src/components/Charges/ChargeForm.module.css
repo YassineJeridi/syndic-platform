@@ -1,0 +1,30 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.error {
+    padding: 12px;
+    background-color: #fee2e2;
+    color: var(--danger);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-top: 16px;
+}
+
+.actions button {
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .actions {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,128 @@
+.receiptPreview {
+    background: white;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    padding: 30px;
+    margin: 20px 0;
+    max-height: 500px;
+    overflow-y: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+}
+
+.receiptPreviewContent {
+    text-align: center;
+}
+
+.receiptPreviewContent h3 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.receiptNumber {
+    font-size: 10px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.section {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.sectionTitle {
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 11px;
+}
+
+.row span {
+    color: #666;
+    font-weight: bold;
+}
+
+.row strong {
+    color: #333;
+    font-weight: bold;
+}
+
+.amount {
+    color: #27ae60 !important;
+    font-size: 12px;
+}
+
+.receiptFooter {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+    font-size: 10px;
+    color: #666;
+}
+
+.receiptFooter p {
+    margin: 3px 0;
+}
+
+.receiptModalActions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.receiptModalActions button {
+    flex: 1;
+    min-width: 120px;
+}
+
+@media (max-width: 768px) {
+    .receiptPreview {
+        padding: 15px;
+        max-height: 400px;
+    }
+
+    .receiptModalActions {
+        flex-direction: column-reverse;
+    }
+
+    .receiptModalActions button {
+        width: 100%;
+    }
+}
+
+@media print {
+    body {
+        margin: 0;
+        padding: 0;
+        background: white;
+    }
+
+    .receiptContainer {
+        background: white;
+    }
+
+    .receiptHeader,
+    .receiptModalActions {
+        display: none !important;
+    }
+
+    .receiptPreview {
+        border: none;
+        max-height: none;
+        padding: 20px;
+        box-shadow: none;
+    }
+}

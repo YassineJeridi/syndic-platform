@@ -1,0 +1,40 @@
+act as a Professional UI / UX designer and a full stack mern stack developer and create a fully local platform for a building syndic 
+that contains all the main features mentioned previously  
+
+this platform have to be as you did describe previously 
+
+all the palform have to fully animated you can use Framer Motion , React Spring  or Anime.js/React-Anime 
+
+the website have to be modern , light vibrant colors
+
+for the icons and the assets yous can use Lordicon , Lottie + React-Lottie , Vivus.js , React Icons , Lineicons , Lottie React , Lucide React 
+
+the website have to be responsive  
+
+technology : use react js , node js , monogo db , vite and javascript  , .module.css files for each components  
+give me the project structure 
+
+make the code simple , user-friendly and clean 
+
+give me the full code 
+
+
+
+
+
+
+this platform isn't for rental follow is for only syndic 
+1 - each building have a syndic fees that have to be payed monthly by the apartment owner 
+2 - in the payment section divide it into Two parts : 
+     a - for the payment of the owners ( monthly fees ) 
+     b - for the payment of the charges :
+                 - fixed charges 
+                 - variable charges  
+add filters for all the lists 
+3 - each apartement is linked to a single building and we cannot find a number of appartment assign to that building > totalApartments 
+4 - add a pop up on the buttom right where it shows the success of the fail of all the operation and identify the error
+5 - add some color codes for the status and the types to make it user friendly and easy to read 
+
+
+output : 
+give me the full code of the files that needs to be updates or added

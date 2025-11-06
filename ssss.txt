@@ -1,0 +1,159 @@
+
+
+each building have a monthly fees that needs to be payed by the owners in that appartment 
+
+each guard can be can be allocated to multiple building 
+
+for each Appartement list add an eye icons when clicking display the owner data
+
+add some color codes for the Appartements Statuts 
+
+for each owner list add a filed that display the current month payment status and add an eye icons in the owners list on click it display the history of payement and how much did he pay 
+
+
+turn the Paiements list into two lists 
+1 - owners payement : the payment of the owners ( monthly fees ) 
+2 - charge payement : the payment of the charges :
+    - fixed charges 
+    - variable charges
+and update the sidebar 
+
+
+
+output : 
+give me the full code of the files that needs to be updates or added
+
+
+
+each guard is assigned to a building 
+display in the building list the following guard 
+display in the building assigned to the guard in the guard list 
+each appartment with status Occupé mush have owners 
+each owner have a balance of money and each mounth he have to pay fees ( the amount of the fees that needs to be payed is the monthlyFee of the buidling the the appartment is located ) 
+display the balance in the owners list 
+do the updates needed for Paiements des propriétaires 
+
+give me a new seed.js based on those udaptes 
+
+
+
+do those updates and give me all the code of all the files needs to be updated
+
+Tableau de bord section display those metrics : 
+number of builing 
+number of Appartements
+number of Appartements Occupés
+number of Appartements Vacants
+number of Appartements En rénovation
+total of caise each month when someone pays that amount is added to the caise ( one caise for all the buildings )
+number of owners who have a negative balance 
+
+Immeubles section : 
+for the display Détails de l'immeuble
+Nom:
+Adresse:
+Ville:
+Code postal:
+nombre Appartements total:
+nombre Appartements appartment Occupés:
+nombre Appartements appartment Vacants:
+nombre Appartements appartment En rénovation:
+Gardien:
+Téléphone gardien:
+Frais mensuels par appartement:
+Revenu mensuel estimé:
+
+in the edit of a building add a label above each input 
+
+to delete a building you need to type the name of the building
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+for the gards : 
+For Modifier le gardien add a label above each input 
+to delete a guard , you have to type his name , note : if the guard is already assigned to a buidling show that 'building name ' will have no guard 
+and after delete show a notification telling that 'building name ' have no guard 
+
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+for the Appartements : 
+Informations du propriétaire , nom et telephone 
+For Modifier l'appartement add a label above each input 
+For Modifier l'appartement add a button on click it turn the apartement status to Vacant and remove the Propriétaire and the confirmation is made by typing the appartemtent number 
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+for the Appartements : 
+   when you click on the eye icons to display the owner information , display only the owner name and phone 
+   Modifier l'appartement : 
+        if you change the Statut to occupé you have to set an owner 
+        if you change the Statut to Vacant or En rénovation you have to remove the owner 
+           and to confirm the status change you need to type the apartment number 
+give me a new seed where all the owners need to be asigned to an apartment 
+
+--------------------------------------------------------------------------------------------------------------------------------------------     
+
+for the Propriétaires section : 
+	when clicking on the print recepite i got recepit that conatins 15 pages ducplicated  
+
+and the recepit contains only in one page : 
+ 
+INFORMATIONS DU PAIEMENT
+Date
+Heure
+Méthode
+PROPRIÉTAIRE
+Nom
+Téléphone
+Emai
+APPARTEMENT
+Immeuble
+Adresse
+Ville
+N° Appartemen
+MONTANTS
+Montant payé
+
+--------------------------------------------------------------------------------------------------------------------------------------------  
+
+Modifier le propriétaire
+For Modifier le gardien add a label above each input 
+for the Historique des paiements : 
+Appartement / montant paye / balance after payement / full date with hour 
+
+
+the payment have only 2 status : 
+	paye / en retard 
+
+--------------------------------------------------------------------------------------------------------------------------------------------  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,109 @@
+.tableContainer {
+    overflow-x: auto;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table thead {
+    background-color: var(--light);
+    border-bottom: 2px solid var(--border);
+}
+
+.table th {
+    padding: 16px;
+    text-align: left;
+    font-weight: 700;
+    color: var(--text-primary);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid var(--border);
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: var(--light);
+}
+
+.table td {
+    padding: 16px;
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.actionBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: transparent;
+}
+
+.view {
+    color: var(--info);
+}
+
+.view:hover {
+    background-color: rgba(59, 130, 246, 0.1);
+}
+
+.edit {
+    color: var(--primary);
+}
+
+.edit:hover {
+    background-color: rgba(99, 102, 241, 0.1);
+}
+
+.delete {
+    color: var(--danger);
+}
+
+.delete:hover {
+    background-color: rgba(239, 68, 68, 0.1);
+}
+
+.loading {
+    padding: 48px;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.empty {
+    padding: 48px;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+
+    .table th,
+    .table td {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .actionBtn {
+        width: 32px;
+        height: 32px;
+    }
+}
